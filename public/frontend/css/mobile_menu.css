@@ -17,7 +17,7 @@ a {
 .wsus__mobile_menu_icon {
   width: 30px;
   height: 30px;
-  background: #2a9cf5;
+  background: #F05C00;
   color: #fff;
   text-align: center;
   line-height: 30px;
@@ -36,7 +36,7 @@ a {
 
 .wsus__mobile_menu_icon:hover {
   color: #fff;
-  background: #0363ae;
+  background: #F05C00;
 }
 
 .wsus__mobile_menu_close {
@@ -62,7 +62,7 @@ a {
 }
 
 .wsus__mobile_menu_close:hover {
-  background: #2a9cf5;
+  background: #F05C00;
 }
 
 #wsus__mobile_menu {
@@ -90,9 +90,9 @@ a {
 
 .mobile_menu_lan li a {
   height: 30px;
-  background: #2a9cf5;
+  background: #F05C00;
   color: #fff;
-  border: 1px solid #2a9cf5;
+  border: 1px solid #F05C00;
   text-align: center;
   line-height: 30px;
   margin-left: 10px;
@@ -130,7 +130,7 @@ a {
 
 .mobile_menu_lan .dropdown-menu li a:hover {
   background: #aad8ff73;
-  color: #007aff;
+  color: #F05C00;
 }
 
 .wsus__mobile_menu_header_icon {
@@ -150,13 +150,13 @@ a {
 	text-align: center;
 	line-height: 20px;
 	font-weight: 600;
-	color: #5897fb;
+	color: #F05C00;
 }
 
 .wsus__mobile_menu_header_icon li a {
   width: 31px;
   height: 31px;
-  background: #2a9cf5;
+  background: #F05C00;
   color: #fff;
   border: 1px solid #2a9cf5;
   text-align: center;
@@ -174,7 +174,7 @@ a {
 
 .wsus__mobile_menu_header_icon li a:hover {
   background: transparent;
-  color: #2a9cf5;
+  color: #F05C00;
   border-color: #2a9cf5;
 }
 

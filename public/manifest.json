@@ -1,0 +1,17 @@
+{
+    "name": "Pawon Resik",
+    "short_name": "PR",
+    "start_url": "/index.php",
+    "background_color": "#6777ef",
+    "description": "Pawon Resik",
+    "display": "fullscreen",
+    "theme_color": "#6777ef",
+    "icons": [
+        {
+            "src": "logo.PNG",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}

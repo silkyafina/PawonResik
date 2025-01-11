@@ -47,7 +47,7 @@
                     <ul class="wsus__menu_item">
                         <li><a  class="{{setActive(['home'])}}" href="{{url('/')}}">home</a></li>
 
-                        <li><a class="{{setActive(['vendor.index'])}}" href="{{route('vendor.index')}}">Seller</a></li>
+                        <li><a class="{{setActive(['vendor.index'])}}" href="{{route('vendor.index')}}">Resto</a></li>
                         <li><a class="{{setActive(['flash-sale'])}}" href="{{route('flash-sale')}}">flash Sale</a></li>
                         <li><a class="{{setActive(['blog'])}}" href="{{route('blog')}}">blog</a></li>
                         <li><a class="{{setActive(['about'])}}" href="{{route('about')}}">about</a></li>
