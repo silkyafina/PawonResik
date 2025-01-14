@@ -1369,7 +1369,8 @@ PRODUCT MODAL VIEW END
   position: relative;
   overflow: hidden;
   border-radius: 5px;
-  width: 100%;
+  max-width: 100%;
+  height: auto;
 }
 
 .wsus__banner_menu_cat_item {
